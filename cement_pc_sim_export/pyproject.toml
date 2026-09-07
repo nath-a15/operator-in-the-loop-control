@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cement_pc_sim"
+version = "0.1.0"
+description = "Cement precalciner physics simulator with reference operator and demonstrations, for imitation/preference-learning research."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Carbon Re"}]
+license = {text = "Proprietary"}
+dependencies = [
+    "numpy>=1.26",
+    "pydantic>=2.5",
+    "pandas>=2.0",
+    "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+plotting = ["matplotlib>=3.7"]
+gym = ["gymnasium>=0.29"]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["cement_pc_sim", "cement_pc_sim._internal", "cement_pc_sim._internal.tests"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+cement_pc_sim = ["demonstrations/*.parquet", "demonstrations/*.md", "*.md"]
+"cement_pc_sim._internal" = ["steady_states.json"]

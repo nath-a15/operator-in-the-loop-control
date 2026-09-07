@@ -1,0 +1,2 @@
+run,n_steps_compared,mean_abs_dT_pc_C,max_abs_dT_pc_C,final_abs_dT_pc_C,mean_abs_ddoc_exit_%,max_abs_ddoc_exit_%,final_abs_ddoc_exit_%
+balanced_daily_cycle,288,0.25589037814160853,1.01947676586542,0.11252940087342722,0.251229800320548,1.7230090107995477,0.021146874333921595

@@ -1,0 +1,2 @@
+run,n_steps_compared,mean_abs_dT_pc_C,max_abs_dT_pc_C,final_abs_dT_pc_C,mean_abs_ddoc_exit_%,max_abs_ddoc_exit_%,final_abs_ddoc_exit_%
+aggressive_ramps,144,0.40435204911686795,0.9927575890332037,0.1443533901298224,0.43652929100140864,1.949561862612459,0.1098588899480224
