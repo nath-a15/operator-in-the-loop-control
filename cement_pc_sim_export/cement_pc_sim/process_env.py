@@ -100,7 +100,7 @@ _DEFAULT_BOUNDARY: dict[str, float] = {
 def default_config() -> SimulationConfig:
     """The shipped default config: fuel cap lifted + steady-state-refitted params.
 
-    Parameters refit against MOK plant steady-state windows
+    Parameters refit against plant steady-state windows
     (``refit_steady_state.py``) — see that script's docstring for method.
     Refit reduced steady-state loss 13× and pulled the simulator's fixed
     points toward realistic operating points (T_pc≈873 °C, DoC≈0.87 at

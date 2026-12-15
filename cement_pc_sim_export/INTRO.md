@@ -67,7 +67,7 @@ spirit of your project brief:
 > accepted or overridden, thus gradually aligning automation with real
 > operator practice rather than heuristic reward functions.*
 
-The simulator is calibrated against MOK plant 2024-2025 steady-state data
+The simulator is calibrated against 2024-2025 plant steady-state data
 (the simulator's fixed points match real plant operation within ±15 °C
 and ±0.06 DoC). The operators are synthetic but each persona embodies a
 trade-off that exists in real shift-pattern operation. The package
@@ -343,7 +343,7 @@ plant data isn't included. Specifically:
   `obs` if your research requires partial observability.
 - **No cooler / kiln dynamics.** Just the precalciner tower.
 - **Single physics calibration.** Real plants vary; ours is calibrated
-  to MOK 2024-2025 data.
+  to one plant's 2024-2025 data.
 - **No quality observables beyond DoC.** No free CaO, no clinker phase
   composition.
 - **The personas share control architecture (PI + safety + feedforward).**

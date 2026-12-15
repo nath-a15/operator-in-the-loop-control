@@ -68,7 +68,7 @@ envelope at this `dt` — see *Stability contract*.
 
 ## The control task
 
-Defined in `task.ControlTask`. Defaults are calibrated to MOK plant
+Defined in `task.ControlTask`. Defaults are calibrated to plant
 steady-state operation (the simulator's parameters were refit against
 plant data via `refit_steady_state.py`). The reference operator at the
 nominal point lands at **t_pc ≈ 873 °C, doc_exit ≈ 87 %** — matching
@@ -79,7 +79,7 @@ plant median operation:
   undercalcination below.
 * **Soft band**: `t_pc ∈ [860, 890] °C`, `doc_exit ∈ [85, 92] %`.
 * **Disturbance**: `material_flow` is exogenous (set by an upstream
-  schedule). MOK plant operates at ~120–150 t/h.
+  schedule). The plant operates at ~120–150 t/h.
 
 You're meant to swap any of these. The class is a `pydantic.BaseModel`
 — pass your own to `ProcessEnv(task=...)`.
@@ -167,7 +167,7 @@ assert this on every CI run.
 ## Operating envelope
 
 Default action clamps in `envelope.Envelope`, chosen ±~30 % around the
-MOK plant operating range. Outside these the simulator's calibration is
+plant operating range. Outside these the simulator's calibration is
 not validated.
 
 * `material_flow ∈ [90, 180] t/h`

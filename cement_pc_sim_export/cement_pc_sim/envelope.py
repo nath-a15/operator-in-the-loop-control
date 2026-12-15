@@ -21,7 +21,7 @@ from pydantic import BaseModel
 class Envelope(BaseModel):
     """Per-action clamping ranges (inclusive)."""
 
-    # Envelope bounds chosen ±~30 % around MOK plant operating ranges.
+    # Envelope bounds chosen ±~30 % around plant operating ranges.
     # Outside these ranges the simulator's calibration is not validated.
     # The pc_fuel cap is set to keep the refitted model out of the
     # refractory-damage region (T_pc > 1100 °C); above ~140 GJ/h the
