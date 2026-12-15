@@ -243,7 +243,7 @@ def _run_open_loop(config: SimulationConfig, controls: dict, n_steps: int,
 # is bounded, NaN-free, and settles to a fixed point. It is deliberately
 # not a control-quality contract — that is the student's research design.
 
-# Nominal scenario controls — chosen to match MOK plant operation.
+# Nominal scenario controls — chosen to match plant operation.
 # The contract verifies stability AROUND this point, not at extreme
 # operating points outside the validated regime.
 NOMINAL_CONTROLS = {

@@ -65,7 +65,7 @@ class Schedule:
 
 
 def schedule_steady(flow: float = 130.0, duration_min: float = 24 * 60.0) -> Schedule:
-    """Constant feed for ``duration_min``. Default 130 t/h matches MOK
+    """Constant feed for ``duration_min``. Default 130 t/h matches the
     plant median operation."""
     return Schedule(
         name="steady",

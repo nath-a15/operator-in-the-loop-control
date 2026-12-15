@@ -42,7 +42,7 @@ from cement_pc_sim._internal.heat_transfer_model import (
 )
 
 
-# Default grid for the share package. Centred around the MOK plant
+# Default grid for the share package. Centred around the plant
 # operating range (m≈130, q≈130, fan≈83) and spanning the envelope.
 DEFAULT_GRID: dict[str, list[float]] = {
     "material_flow": [90.0, 110.0, 130.0, 150.0, 180.0],

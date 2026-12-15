@@ -31,7 +31,7 @@ from pydantic import BaseModel, Field
 class ControlTask(BaseModel):
     """Declarative task spec — no learning code, just the problem statement.
 
-    Defaults are calibrated to MOK plant steady-state operation
+    Defaults are calibrated to plant steady-state operation
     (refit_steady_state.py): ~873 °C, ~88 % DoC at ~130 t/h feed.
     Bands centred on the plant's observed range.
     """
